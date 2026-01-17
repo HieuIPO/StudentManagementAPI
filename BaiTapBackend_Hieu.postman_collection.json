@@ -1,0 +1,202 @@
+{
+  "info": {
+    "_postman_id": "cf541ec7-822a-4ad8-a03c-ce9960c4f060",
+    "name": "BaiTapBackend_Hieu",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51589711",
+    "_collection_link": "https://go.postman.co/collection/51589711-cf541ec7-822a-4ad8-a03c-ce9960c4f060?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "tao lop học",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"CNTT23A-CS\",\r\n  \"description\": \"Lớp Test Demo\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:7034/api/Classes",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7034",
+          "path": [
+            "api",
+            "Classes"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "thêm sinh viên",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"fullName\": \"Huynh Minh Hieu\",\r\n  \"email\": \"hieu@gmail.com\",\r\n  \"dateOfBirth\": \"2003-02-02T00:00:00\",\r\n  \"classId\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:7034/api/Students",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7034",
+          "path": [
+            "api",
+            "Students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "xem ds sinh viên",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:7034/api/Students",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7034",
+          "path": [
+            "api",
+            "Students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "sửa tên sinh viên",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"id\": 2,\r\n  \"fullName\": \"Nguyen Van Hieu Dep Trai\",\r\n  \"email\": \"hieu@gmail.com\",\r\n  \"dateOfBirth\": \"2003-01-01T00:00:00\",\r\n  \"classId\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:7034/api/Students/2",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7034",
+          "path": [
+            "api",
+            "Students",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "xóa sinh viên",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:7034/api/Students/1",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7034",
+          "path": [
+            "api",
+            "Students",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "lấy ds lớp",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:7034/api/Classes",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7034",
+          "path": [
+            "api",
+            "Classes"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "xem chi tiết lớp",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:7034/api/Classes/3",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7034",
+          "path": [
+            "api",
+            "Classes",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "xem chi tiết sinh viên",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:7034/api/Students/1",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7034",
+          "path": [
+            "api",
+            "Students",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
